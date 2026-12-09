@@ -3,7 +3,7 @@
     "name": "Selected CV",
     "list": {
       "profile": {
-        "title": "Wonhyuk Son (b.1999)",
+        "title": "Wonhyuk Son",
         "items": [
           {
             "year": null,
@@ -87,7 +87,7 @@
           {
             "year": null,
             "text": [
-              "Born in 1999 Seoul, South Korea"
+              "Born 1999, Seoul, Korea\n\nLives in Gwangmyeong, works in Seoul and Incheon"
             ]
           }
         ]
@@ -164,7 +164,7 @@
           {
             "year": "2025",
             "text": [
-              "Incheon-Qingdao Rubbing Project, Incheon·Qingdao, KR·CH (co-curated)*"
+              "Incheon-Qingdao Rubbing Project, Incheon·Qingdao, KR·CN (co-curated)*"
             ]
           }
         ]
