@@ -66,6 +66,10 @@ export default {
       color: #000;
     }
   }
+
+  .filter-item-empty:first-child {
+    display: none;
+  }
 }
 
 @media (max-width: 768px) {
@@ -73,6 +77,10 @@ export default {
     overflow: auto hidden;
     margin-left: -16px;
     width: calc(100% + 32px);
+
+    .filter-item-empty:first-child {
+      display: block;
+    }
   }
 }
 </style>
