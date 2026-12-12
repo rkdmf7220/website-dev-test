@@ -1,6 +1,6 @@
 <template>
   <nav id="mobile-nav" v-if="this.$route.name !== 'Intro'"
-       :class="[{active: this.showMobileNav}, {'open-search': this.showMobileSearchBar}]">
+       :class="[{active: this.showMobileNav}, {'open-search': this.showMobileSearchBar}, {'nav-light': navTextLight}]">
     <router-link @click="closeMobileMenu(false)" :to="`/${useStore().lang}/main`" class="logo">Wonhyuk Son</router-link>
     <div class="search-bar-wrap">
       <button @click="onClickMobileSearchActiveBtn" class="search-active-btn">
@@ -24,9 +24,11 @@ import svgIcon from "../../public/img/svgIcon.js";
 import MobileSearchBarWrap from "./search/MobileSearchBarWrap.vue";
 import LangContainer from "./LangContainer.vue";
 import {useStore} from "../stores/index.js";
+import adaptiveNavColor from "../mixins/adaptiveNavColor.js";
 
 export default {
   name: "MobileGlobalNav",
+  mixins: [adaptiveNavColor],
   components: {LangContainer, MobileSearchBarWrap, MobileHamburgerMenu},
   computed: {
     svgIcon() {
@@ -51,16 +53,36 @@ export default {
   watch: {
     // store에 값이 있을 때(search 페이지에 params가 있을 때) 검색어 기본 값 설정
     searchKeywordInStore(newValue) {
-      console.log('test')
       if (!newValue || newValue.length === 0) {
         return;
       }
       this.inputText = newValue;
       this.showSearchInput = true;
+    },
+    // 메뉴/검색바가 열리고 닫힐 때 글자색을 다시 판단 (열린 상태에선 자동 전환 off)
+    showMobileNav() {
+      this.scheduleNavColorUpdate();
+    },
+    showMobileSearchBar() {
+      this.scheduleNavColorUpdate();
     }
   },
   methods: {
     useStore,
+    navRootEl() {
+      return document.getElementById("mobile-nav");
+    },
+    navSampleTargets() {
+      const root = this.navRootEl();
+      if (!root) {
+        return [];
+      }
+      return Array.from(root.querySelectorAll(".logo, .search-icon, .btn-hamburger"));
+    },
+    // 햄버거 메뉴(dim 배경 + 흰 글자)나 검색바(흰 배경) 열린 상태에선 기존 스타일이 처리
+    shouldSkipNavColor() {
+      return this.showMobileNav || this.showMobileSearchBar;
+    },
     onClickMenu() {
       this.showMobileNav = !this.showMobileNav
       this.showMobileSearchBar = false;
@@ -135,6 +157,25 @@ export default {
 
   &.open-search {
     background-color: #fff;
+  }
+
+  // 배경이 어두울 때 GNB 요소를 흰색으로 (햄버거/검색 열린 상태에는 적용 안 됨)
+  &.nav-light {
+    .logo {
+      color: #fff;
+    }
+
+    .search-bar-wrap .search-active-btn .search-icon {
+      background-color: #fff;
+    }
+
+    .btn-hamburger {
+      span,
+      span::before,
+      span::after {
+        background-color: #fff;
+      }
+    }
   }
 
   .logo {
