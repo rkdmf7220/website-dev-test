@@ -15,9 +15,17 @@ const imageCanvasCache = new Map();
 function getCanvasEntry(url, onReady) {
   let entry = imageCanvasCache.get(url);
   if (entry) {
+    // 이미 로드 중인 이미지라면, 뒤늦게 요청한 구독자의 콜백도 추가로 등록한다.
+    // (여러 네비 컴포넌트가 같은 배경 이미지를 공유하므로 모두에게 통지되어야 함)
+    if (!entry.ready && !entry.error && typeof onReady === "function") {
+      entry.callbacks.add(onReady);
+    }
     return entry;
   }
-  entry = { ready: false, error: false, canvas: null, ctx: null, natW: 0, natH: 0 };
+  entry = { ready: false, error: false, canvas: null, ctx: null, natW: 0, natH: 0, callbacks: new Set() };
+  if (typeof onReady === "function") {
+    entry.callbacks.add(onReady);
+  }
   imageCanvasCache.set(url, entry);
 
   const img = new Image();
@@ -38,12 +46,13 @@ function getCanvasEntry(url, onReady) {
     entry.natW = img.naturalWidth;
     entry.natH = img.naturalHeight;
     entry.ready = true;
-    if (typeof onReady === "function") {
-      onReady();
-    }
+    // 이 이미지를 기다리던 모든 구독자에게 재측정을 통지
+    entry.callbacks.forEach((cb) => cb());
+    entry.callbacks.clear();
   };
   img.onerror = () => {
     entry.error = true;
+    entry.callbacks.clear();
   };
   img.src = url;
   return entry;
