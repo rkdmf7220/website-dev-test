@@ -926,6 +926,71 @@
   },
   {
     "type": "news",
+    "id": "26-Singapore-fourm",
+    "collectionType": "fourm",
+    "title": "Local Art Encountered in Singapore, Stories Continued in Incheon",
+    "year": 2026,
+    "caption": "December 10, 2026",
+    "info": [
+      {
+        "title": "Organized by",
+        "text": "Incheon Foundation for Arts and Culture (IFAC)"
+      },
+      {
+        "title": "Venue",
+        "text": "Incheon Art Platform (C)"
+      },
+      {
+        "title": "Introduction",
+        "text": "IFAC International Exchange and Cooperation Program: Singapore Research Presentation Forum"
+      }
+    ],
+    "thumb": "img/news/26-Singapore-fourm/01.jpg",
+    "imgs": [
+      "img/news/26-Singapore-fourm/01.jpg",
+      "img/news/26-Singapore-fourm/02.jpg",
+      "img/news/26-Singapore-fourm/03.jpeg"
+    ]
+  },
+  {
+    "type": "news",
+    "id": "26-Incheon-artwalk",
+    "collectionType": "program",
+    "title": "Inchoen Art Walk",
+    "year": 2026,
+    "caption": "October 10, 2026",
+    "info": [
+      {
+        "title": "Organized by",
+        "text": "Incheon Art Platform"
+      },
+      {
+        "title": "Organized by",
+        "text": "Incheon Spectacle, Wonhyuk Son"
+      },
+      {
+        "title": "Hosted by",
+        "text": "Wonhyuk Son"
+      },
+      {
+        "title": "Introduction",
+        "text": "Incheon Art Walk is an affiliated program of Incheon Art Road, in which participants explore exhibition spaces and artworks in the Open Port and Baedari areas together with Wonhyuk Son, an artist based in Incheon."
+      }
+    ],
+    "thumb": "img/archive/2026-Incheonartroad-Project/06.jpg",
+    "imgs": [
+      "img/archive/2026-Incheonartroad-Project/06.jpg",
+      "img/news/26-Incheon-artwalk/02.jpg",
+      "img/news/26-Incheon-artwalk/03.jpg",
+      "img/news/26-Incheon-artwalk/04.jpg",
+      "img/news/26-Incheon-artwalk/05.jpg",
+      "img/news/26-Incheon-artwalk/06.jpg",
+      "img/news/26-Incheon-artwalk/07.jpg",
+      "img/news/26-Incheon-artwalk/08.jpg"
+    ]
+  },
+  {
+    "type": "news",
     "id": "25-Incheon-Art-Bank-Collection",
     "collectionType": "selection",
     "title": "Incheon Art Bank Collection",

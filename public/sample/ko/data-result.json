@@ -928,25 +928,66 @@
   {
     "type": "news",
     "id": "26-Singapore-fourm",
-    "collectionType": "round table",
+    "collectionType": "fourm",
     "title": "싱가포르에서 만난 로컬 예술, 인천에서 이어가는 이야기",
     "year": 2026,
     "caption": "2026년 12월 10일",
     "info": [
       {
-        "title": "소장처",
-        "text": "인천미술은행"
+        "title": "주최·주관",
+        "text": "인천문화재단"
       },
       {
-        "title": "캡션",
-        "text": "블록, 2023, 캔버스에 아크릴릭, 53 x 53cm"
+        "title": "장소",
+        "text": "인천아트플랫폼 C동"
+      },
+      {
+        "title": "소개",
+        "text": "인천문화재단 해외교류협력사업 싱가포르 리서치 발제 포럼"
       }
     ],
-    "thumb": "img/news/26-Singapore-fourm/01.png",
+    "thumb": "img/news/26-Singapore-fourm/01.jpg",
     "imgs": [
       "img/news/26-Singapore-fourm/01.jpg",
       "img/news/26-Singapore-fourm/02.jpg",
       "img/news/26-Singapore-fourm/03.jpeg"
+    ]
+  },
+  {
+    "type": "news",
+    "id": "26-Incheon-artwalk",
+    "collectionType": "program",
+    "title": "인천아트워크",
+    "year": 2026,
+    "caption": "2026년 10월",
+    "info": [
+      {
+        "title": "주최·주관",
+        "text": "인천아트플랫폼"
+      },
+      {
+        "title": "기획",
+        "text": "인천스펙타클, 손원혁"
+      },
+      {
+        "title": "진행",
+        "text": "손원혁"
+      },
+      {
+        "title": "소개",
+        "text": "인천아트워크는 인천에서 활동하는 작가 손원혁과 함께 개항장과 배다리 일대의 전시 공간과 작품을 살펴보는 인천아트로드의 연계 프로그램입니다."
+      }
+    ],
+    "thumb": "img/archive/2026-Incheonartroad-Project/06.jpg",
+    "imgs": [
+      "img/archive/2026-Incheonartroad-Project/06.jpg",
+      "img/news/26-Incheon-artwalk/02.jpg",
+      "img/news/26-Incheon-artwalk/03.jpg",
+      "img/news/26-Incheon-artwalk/04.jpg",
+      "img/news/26-Incheon-artwalk/05.jpg",
+      "img/news/26-Incheon-artwalk/06.jpg",
+      "img/news/26-Incheon-artwalk/07.jpg",
+      "img/news/26-Incheon-artwalk/08.jpg"
     ]
   },
   {

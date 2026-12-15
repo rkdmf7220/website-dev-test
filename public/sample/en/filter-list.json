@@ -75,7 +75,13 @@
     "id": "round table",
     "name": "Round table"
   },{
+    "id": "fourm",
+    "name": "Fourm"
+  },{
     "id": "selection",
     "name": "Selection"
+  },{
+    "id": "program",
+    "name": "Program"
   }]
 }
