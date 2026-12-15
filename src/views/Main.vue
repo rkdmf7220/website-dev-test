@@ -7,7 +7,7 @@
     ></div>
     <div class="contents">
       <div class="exhibition">
-        <router-link to="/archives">
+        <router-link :to="`/${useStore().lang}/archives`">
           <h4 class="title">{{ isKorean ? "전시" : "EXHIBITIONS" }}</h4>
           <span
             :style="{
@@ -23,7 +23,7 @@
         </ul>
       </div>
       <div class="news">
-        <router-link to="/news">
+        <router-link :to="`/${useStore().lang}/news`">
           <h4 class="title">{{ isKorean ? "소식" : "NEWS" }}</h4>
           <span
             :style="{
@@ -52,6 +52,9 @@ import Constants from "../contants/constants.js";
 export default {
   name: "Main",
   components: { GalleryListItem, PageTitle },
+  methods: {
+    useStore,
+  },
   computed: {
     svgIcon() {
       return svgIcon;
