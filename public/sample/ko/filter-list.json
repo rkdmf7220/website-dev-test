@@ -35,6 +35,10 @@
   "typography": [{
     "id": "_ALL_",
     "name": "전체"
+  },{
+    "id": "2023",
+    "name": "2023"
+  },{
   }],
   "texts": [{
     "id": "_ALL_",
