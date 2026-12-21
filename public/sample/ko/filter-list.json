@@ -70,13 +70,13 @@
      "id": "publication",
     "name": "출판"
   },{
-    "id": "selection",
-    "name": "선정"
+    "id": "talk",
+    "name": "대화"
   },{
     "id": "program",
     "name": "프로그램"
   },{
-    "id": "talk",
-    "name": "대화"
+    "id": "selection",
+    "name": "선정"
   }]
 }

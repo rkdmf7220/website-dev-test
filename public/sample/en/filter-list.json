@@ -70,13 +70,13 @@
      "id": "publication",
     "name": "Publications"
   },{
-    "id": "selection",
-    "name": "Selections"
+    "id": "talk",
+    "name": "Talks"
   },{
     "id": "program",
     "name": "Programs"
   },{
-    "id": "talk",
-    "name": "Talks"
+    "id": "selection",
+    "name": "Selections"
   }]
 }
