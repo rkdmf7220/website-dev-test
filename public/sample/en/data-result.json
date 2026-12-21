@@ -914,7 +914,7 @@
   {
     "type": "news",
     "id": "26-Singapore-fourm",
-    "collectionType": "fourm",
+    "collectionType": "talk",
     "title": "Local Art Encountered in Singapore, Stories Continued in Incheon",
     "year": 2026,
     "caption": "December 10, 2026",
@@ -1096,7 +1096,7 @@
   {
     "type": "news",
     "id": "23-OS-Round-table",
-    "collectionType": "round table",
+    "collectionType": "talk",
     "title": "OS Round table",
     "year": 2023,
     "caption": "January 28, 2023",

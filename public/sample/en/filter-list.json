@@ -68,18 +68,15 @@
     "name": "All"
   },{
      "id": "publication",
-    "name": "Publication"
-  },{
-    "id": "round table",
-    "name": "Round table"
-  },{
-    "id": "fourm",
-    "name": "Fourm"
+    "name": "Publications"
   },{
     "id": "selection",
-    "name": "Selection"
+    "name": "Selections"
   },{
     "id": "program",
-    "name": "Program"
+    "name": "Programs"
+  },{
+    "id": "talk",
+    "name": "Talks"
   }]
 }

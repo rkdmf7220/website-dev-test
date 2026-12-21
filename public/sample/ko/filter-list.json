@@ -70,16 +70,13 @@
      "id": "publication",
     "name": "출판"
   },{
-    "id": "round table",
-    "name": "라운드테이블"
-  },{
-    "id": "fourm",
-    "name": "포럼"
-  },{
     "id": "selection",
     "name": "선정"
   },{
     "id": "program",
     "name": "프로그램"
+  },{
+    "id": "talk",
+    "name": "대화"
   }]
 }

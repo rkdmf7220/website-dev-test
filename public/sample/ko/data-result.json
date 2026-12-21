@@ -915,7 +915,7 @@
   {
     "type": "news",
     "id": "26-Singapore-fourm",
-    "collectionType": "fourm",
+    "collectionType": "talk",
     "title": "싱가포르에서 만난 로컬 예술, 인천에서 이어가는 이야기",
     "year": 2026,
     "caption": "2026년 12월 10일",
@@ -1093,7 +1093,7 @@
   {
     "type": "news",
     "id": "23-OS-Round-table",
-    "collectionType": "round table",
+    "collectionType": "talk",
     "title": "옵서버 라운드 테이블",
     "year": 2023,
     "caption": "2023년 1월 28일",
