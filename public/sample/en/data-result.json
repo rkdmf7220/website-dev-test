@@ -125,7 +125,7 @@
     "collectionType": "assembly",
     "title": "Assembly",
     "year": 2023,
-    "caption": "2023, Acrylic, slikscreen on paper, 39.4 x 27.2cm",
+    "caption": "2023, Acrylic, silkscreen on paper, 39.4 x 27.2cm",
     "thumb": "img/painting/Assembly20231021/01.jpg",
     "imgs": [
       "img/painting/Assembly20231021/01.jpg"
@@ -137,7 +137,7 @@
     "collectionType": "assembly",
     "title": "Assembly",
     "year": 2023,
-    "caption": "2023, Slikscreen on paper, 39.4 x 27.2cm",
+    "caption": "2023, Silkscreen on paper, 39.4 x 27.2cm",
     "thumb": "img/painting/Assembly20231020/01.jpg",
     "imgs": [
       "img/painting/Assembly20231020/01.jpg"
@@ -185,7 +185,7 @@
     "collectionType": "assemble abstract",
     "title": "Block",
     "year": 2023,
-    "caption": "2023, Acrylic on canvas, 53 x 53cm, Incheon Art Bank, Korea",
+    "caption": "2023, Acrylic on canvas, 53 × 53 cm, Collection of Incheon Art Bank, Korea",
     "thumb": "img/painting/Block20231002/01.jpg",
     "imgs": [
       "img/painting/Block20231002/01.jpg"
@@ -487,7 +487,7 @@
       "img/sculpture/buddha/03.jpg",
       "img/sculpture/buddha/04.jpg"
     ],
-    "caption": "2021, Slikscreen on canvas, Tv, Lego brick, Dimensions variable (140 x 430 x 400cm)",
+    "caption": "2021, Silkscreen on canvas, Tv, Lego brick, Dimensions variable (140 x 430 x 400cm)",
     "text": "An infinite white Buddha who expands and converges infinitely, whose expression and shape cannot be clearly seen, looks at the transparent Buddha.\nThrough the prism of the transparent Buddha's face, the white Buddha turns into the original digital colors RGB (Red, Green, Blue) and CMYK (Cyan, Magenta, Yellow, and Black).\nThrough the prism, the transmitted color circulates back to the infinite Buddha.\nAll of the colors circulate and can implement all the colors, expand and converge through the form of Buddha. In a color-circulating hourglass structure, the Buddha, which continuously expands and converges, circulates in a circle of 4-3-1-∞ (infinite)."
   },
   {
@@ -892,7 +892,7 @@
       },
       {
         "title": "Introduction",
-        "text": "Dreamland·assemblogy is a catalog that compiles individual exhibitions held at the Gwangmyeong Civic Center and CICA Museum, featuring artist's notes and a curator's essay by Haesun Chung."
+        "text": "Dream Land·assemblogy documents Wonhyuk Son’s solo exhibitions at Gwangmyeong Citizen Hall and CICA Museum. The catalog includes notes by the artist and an essay by curator Haesun Chung."
       },
       {
         "type": "PDF",
@@ -915,7 +915,7 @@
     "type": "news",
     "id": "26-Singapore-fourm",
     "collectionType": "talk",
-    "title": "Local Art Encountered in Singapore, Stories Continued in Incheon",
+    "title": "Discovering Local Art in Singapore, Continuing the Conversation in Incheon",
     "year": 2026,
     "caption": "December 10, 2026",
     "info": [
@@ -929,7 +929,7 @@
       },
       {
         "title": "Introduction",
-        "text": "IFAC International Exchange and Cooperation Program 'Your City, My City 2': Singapore Research Presentation Forum"
+        "text": "This forum presents research conducted in Singapore for 'Your City, My City 2,' part of IFAC’s International Exchange and Cooperation Program."
       }
     ],
     "thumb": "img/news/26-Singapore-fourm/01.jpg",
@@ -943,7 +943,7 @@
     "type": "news",
     "id": "26-Incheon-artwalk",
     "collectionType": "program",
-    "title": "Incheon Art Road-Related Program: Incheon Art Walk",
+    "title": "Incheon Art Walk, a program of Incheon Art Road",
     "year": 2026,
     "caption": "October, 2026",
     "info": [
@@ -961,7 +961,7 @@
       },
       {
         "title": "Introduction",
-        "text": "Incheon Art Walk is an related program of Incheon Art Road, in which participants explore exhibition spaces and artworks in the Open Port and Baedari areas together with Wonhyuk Son, an artist based in Incheon."
+        "text": "Incheon Art Walk is part of Incheon Art Road. Artist Wonhyuk Son, who works in Incheon, guides visitors through exhibition spaces in the Open Port and Baedari neighborhoods and introduces the works on view."
       }
     ],
     "thumb": "img/archive/2026-Incheonartroad-Project/06.jpg",
@@ -1044,7 +1044,7 @@
       },
       {
         "title": "Introduction",
-        "text": "A booklet of Incheon and Qingdao rubbings from the IFAC International Exchange and Cooperation Program 'Your City, My City' project."
+        "text": "This booklet brings together rubbings made in Incheon and Qingdao. It was produced for 'Your City, My City,' a project within IFAC’s International Exchange and Cooperation Program."
       },
       {
         "type": "PDF",
@@ -1077,7 +1077,7 @@
         "text": "CICA PRESS"
       },
       {
-        "title": "ISBN",
+        "title": "ISSN",
         "text": "2672-0345 35"
       },
       {
@@ -1141,7 +1141,7 @@
       },
       {
         "title": "Introduction",
-        "text": "『Vibrating Birds and Handwritten Letter』 is composed of (1) the 16th exhibition of the Korea Typography Society, (2) a new novel by SF novelist Kim Cho-yeop, (3) a video work involving 194 members and non-members, (4) an offline publication covering works and participants on paper, and (5) an an online website."
+        "text": "Vibrating Birds and Handwritten Letter takes five forms. It is the 16th exhibition of the Korean Society of Typography, a new story by science fiction writer Kim Cho-yeop, and a 26-minute video featuring contributions from 194 individuals and teams, including both members and nonmembers of the society. A print publication and an online edition document the works and their contributors."
       }
     ],
     "thumb": "img/news/22-Vibrating-Birds-and-Handwritten-Letter/01.jpg",
@@ -1155,13 +1155,13 @@
     "type": "archives",
     "id": "2026-Open-storage",
     "collectionType": "group exhibition",
-    "title": "Incheon Art Bank New Acquisitions: Exhbition Open storage",
+    "title": "Incheon Art Bank New Acquisitions Exhibition: Open Storage",
     "year": 2026,
     "caption": "November 30 - December 18, 2026",
     "info": [
       {
         "title": "Venue",
-        "text": "Incheon Art Bank Open Storage, 4F Library, Incheon Campus, Gyeongin National University of Education"
+        "text": "Incheon Art Bank Open Storage, 4th floor of the library, Incheon Campus, Gyeongin National University of Education"
       },
       {
         "title": "Organized by",
@@ -1189,7 +1189,7 @@
     "type": "archives",
     "id": "2026-Incheonartroad-Project",
     "collectionType": "project",
-    "title": "Inchoen Art Road",
+    "title": "Incheon Art Road",
     "year": 2026,
     "caption": "October 1 - 31, 2026",
     "info": [
@@ -1211,16 +1211,16 @@
       },
       {
         "title": "Public Program",
-        "text": "Incheon Art Walk Wonhyuk Son"
+        "text": "Incheon Art Walk, led by Wonhyuk Son"
       },
       {
         "title": "Introduction",
-        "text": "As a community-based project, Incheon Art Road is an art tour program that invites citizens to visit cultural and art spaces in person and experience Incheon's visual art ecosystem firsthand."
+        "text": "Incheon Art Road invites residents to discover the city’s art scene by visiting local arts and cultural venues."
       },
       {
         "type": "PDF",
         "link": "pdf/Incheonartroad Project.pdf",
-        "fileName": "Inchoen Art Road Leaflet.pdf"
+        "fileName": "Incheon Art Road Leaflet.pdf"
       }
     ],
     "thumb": "img/archive/2026-Incheonartroad-Project/thumb.jpg",
@@ -1291,7 +1291,7 @@
     "info": [
       {
         "title": "Participating Artists",
-        "text": "Jiseon Kwon, Minhoon Kim, Joongkyun Kim, Kyeongmin Ro, Wonhyuk Son, Yoonjeong Cho, Nacjun Choi, Hyunyoung Ham"
+        "text": "Jiseon Kwon, Minhoon Kim, Yeonjin Kim, Joongkyun Kim, Kyeongmin Ro, Wonhyuk Son, Yoonjeong Cho, Nacjun Choi, Hyunyoung Ham"
       },
       {
         "title": "Venue",
@@ -1438,7 +1438,7 @@
         "text": "Ob/Scene Festival"
       },
       {
-        "title": "Exihibition catalogue",
+        "title": "Exhibition catalog",
         "text": "Workroom Specter (ISBN: 979-11-89356-88-0(00600))"
       }
     ],
@@ -1611,7 +1611,7 @@
     "collectionType": "group exhibition",
     "title": "Relativity Circuit: Sustainability Report",
     "year": 2021,
-    "caption": "September 29 - October 4",
+    "caption": "September 29 - October 4, 2021",
     "info": [
       {
         "title": "Participating Artists",
