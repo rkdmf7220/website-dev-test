@@ -848,28 +848,6 @@
   },
   {
     "type": "typography",
-    "id": "book-Dream-Land-assemblogy",
-    "collectionType": "book",
-    "title": "Dream Land·assemblogy",
-    "year": 2023,
-    "caption": "2023, Offset, Perfect binding, 203 x 254mm, 72page",
-    "thumb": "img/typography/23-Dream-Land-assemblogy/01.jpg",
-    "imgs": [
-      "img/typography/23-Dream-Land-assemblogy/01.jpg",
-      "img/typography/23-Dream-Land-assemblogy/02.jpg",
-      "img/typography/23-Dream-Land-assemblogy/03.jpg",
-      "img/typography/23-Dream-Land-assemblogy/04.jpg",
-      "img/typography/23-Dream-Land-assemblogy/05.jpg",
-      "img/typography/23-Dream-Land-assemblogy/06.jpg",
-      "img/typography/23-Dream-Land-assemblogy/07.jpg",
-      "img/typography/23-Dream-Land-assemblogy/08.jpg",
-      "img/typography/23-Dream-Land-assemblogy/09.jpg",
-      "img/typography/23-Dream-Land-assemblogy/10.jpg",
-      "img/typography/23-Dream-Land-assemblogy/11.jpg"
-    ]
-  },
-  {
-    "type": "typography",
     "id": "23-Dream-Land-assemblogy",
     "collectionType": "2023",
     "title": "Dream Land·assemblogy",
