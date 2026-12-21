@@ -35,12 +35,6 @@
   "typography": [{
     "id": "_ALL_",
     "name": "전체"
-    },{
-      "id": "poster",
-      "name": "포스터"
-    },{
-      "id": "book",
-      "name": "책"
   }],
   "texts": [{
     "id": "_ALL_",

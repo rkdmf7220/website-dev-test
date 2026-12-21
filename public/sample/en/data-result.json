@@ -870,59 +870,68 @@
   },
   {
     "type": "typography",
-    "id": "spaceship",
-    "collectionType": "poster",
-    "title": "Wrecked but seemingly undamaged spcaeship",
-    "year": 2022,
-    "caption": "2022, Screen and Print on paper, 101.6 x 57.15cm (3840 x 2160px)",
-    "thumb": "img/typography/spaceship/01.jpg",
-    "imgs": [
-      "img/typography/spaceship/01.jpg"
-    ]
-  },
-  {
-    "type": "typography",
-    "id": "assemblogy",
-    "collectionType": "poster",
-    "title": "Assemblogy: compose and combine",
-    "year": 2022,
-    "caption": "2021, Print on paper, 59.4 x 84.1cm",
-    "thumb": "img/typography/assemblogy/01.jpg",
-    "imgs": [
-      "img/typography/assemblogy/01.jpg"
-    ]
-  },
-  {
-    "type": "typography",
-    "id": "poster-buddha",
-    "collectionType": "poster",
-    "title": "Dream Land : color",
-    "year": 2021,
-    "caption": "2021, Print on paper, 59.4 x 84.1cm",
-    "thumb": "img/typography/buddha/01.jpg",
-    "imgs": [
-      "img/typography/buddha/01.jpg",
-      "img/typography/buddha/02.jpg",
-      "img/typography/buddha/04.jpg",
-      "img/typography/buddha/05.jpg"
+    "id": "23-Dream-Land-assemblogy",
+    "collectionType": "publication",
+    "title": "Dream Land·assemblogy",
+    "year": 2023,
+    "caption": "November, 2023",
+    "info": [
+      {
+        "title": "Publisher",
+        "text": "Independent Publishing"
+      },
+      {
+        "title": "Specification",
+        "text": "Offset, Perfect binding, 203 x 254mm, 72page"
+      },
+      {
+        "title": "Edited, Designed by",
+        "text": "Wonhyuk Son"
+      },
+      {
+        "title": "Written by",
+        "text": "Haesun Chung"
+      },
+      {
+        "title": "Translated by",
+        "text": "Seoulselection"
+      },
+      {
+        "title": "Photo by",
+        "text": "Heesang Ahn, Gwangmyeong Foundation for Arts and Culture"
+      },
+      {
+        "title": "Thanks to",
+        "text": "Jisook moon, Sungwoon Yoo"
+      },
+      {
+        "title": "Printed by",
+        "text": "Intime"
+      },
+      {
+        "title": "Sponsored by",
+        "text": "Incheon Metropolitan City, Incheon Foundation for Arts and Culture, Space Ilbu"
+      },
+      {
+        "title": "Introduction",
+        "text": "Dreamland·assemblogy is a catalog that compiles individual exhibitions held at the Gwangmyeong Civic Center and CICA Museum, featuring artist's notes and a curator's essay by Haesun Chung."
+      },
+      {
+        "type": "PDF",
+        "link": "pdf/Dream Land·assemblogy.pdf",
+        "fileName": "Dream Land·assemblogy.pdf"
+      }
     ],
-    "text": "The poster is in the form of an assembly of RGB and CMYK Lego Buddha positioned in a non- square Hangeul."
-  },
-  {
-    "type": "typography",
-    "id": "cycle-square",
-    "collectionType": "poster",
-    "title": "Cycle (square)",
-    "year": 2020,
-    "caption": "2020, Digital printing, 59.4 x 84.1cm",
-    "thumb": "img/typography/cycle/04.jpg",
+    "thumb": "img/typography/23-Dream-Land-assemblogy/01.jpg",
     "imgs": [
-      "img/typography/cycle/01.jpg",
-      "img/typography/cycle/02.jpg",
-      "img/typography/cycle/03.jpg",
-      "img/typography/cycle/04.jpg"
-    ],
-    "text": "The principle of stroke addition, which changes shape as sound becomes stronger and weaker, can be compared implicitly to the circulation of the human world through the use of letters created by humans again.\nThere is a surreal structure in which the beginning and end of time cannot be separated, as well as geometric and concrete artistic characteristics in the form of sans serif."
+      "img/typography/23-Dream-Land-assemblogy/01.jpg",
+      "img/typography/23-Dream-Land-assemblogy/02.jpg",
+      "img/typography/23-Dream-Land-assemblogy/03.jpg",
+      "img/typography/23-Dream-Land-assemblogy/08.jpg",
+      "img/typography/23-Dream-Land-assemblogy/09.jpg",
+      "img/typography/23-Dream-Land-assemblogy/10.jpg",
+      "img/typography/23-Dream-Land-assemblogy/11.jpg"
+    ]
   },
   {
     "type": "news",
@@ -1075,69 +1084,6 @@
       "img/news/25-Incheon-Qingdao-Rubbing-Project/06.jpg",
       "img/news/25-Incheon-Qingdao-Rubbing-Project/07.jpg",
       "img/news/25-Incheon-Qingdao-Rubbing-Project/08.jpg"
-    ]
-  },
-  {
-    "type": "news",
-    "id": "23-Dream-Land-assemblogy",
-    "collectionType": "publication",
-    "title": "Dream Land·assemblogy",
-    "year": 2023,
-    "caption": "November, 2023",
-    "info": [
-      {
-        "title": "Publisher",
-        "text": "Independent Publishing"
-      },
-      {
-        "title": "Specification",
-        "text": "Offset, Perfect binding, 203 x 254mm, 72page"
-      },
-      {
-        "title": "Edited, Designed by",
-        "text": "Wonhyuk Son"
-      },
-      {
-        "title": "Written by",
-        "text": "Haesun Chung"
-      },
-      {
-        "title": "Translated by",
-        "text": "Seoulselection"
-      },
-      {
-        "title": "Photo by",
-        "text": "Heesang Ahn, Gwangmyeong Foundation for Arts and Culture"
-      },
-      {
-        "title": "Thanks to",
-        "text": "Jisook moon, Sungwoon Yoo"
-      },
-      {
-        "title": "Printed by",
-        "text": "Intime"
-      },
-      {
-        "title": "Sponsored by",
-        "text": "Incheon Metropolitan City, Incheon Foundation for Arts and Culture, Space Ilbu"
-      },
-      {
-        "title": "Introduction",
-        "text": "Dreamland·assemblogy is a catalog that compiles individual exhibitions held at the Gwangmyeong Civic Center and CICA Museum, featuring artist's notes and a curator's essay by Haesun Chung."
-      },
-      {
-        "type": "PDF",
-        "link": "pdf/Dream Land·assemblogy.pdf",
-        "fileName": "Dream Land·assemblogy.pdf"
-      }
-    ],
-    "thumb": "img/typography/23-Dream-Land-assemblogy/01.jpg",
-    "imgs": [
-      "img/typography/23-Dream-Land-assemblogy/01.jpg",
-      "img/typography/23-Dream-Land-assemblogy/02.jpg",
-      "img/typography/23-Dream-Land-assemblogy/03.jpg",
-      "img/typography/23-Dream-Land-assemblogy/08.jpg",
-      "img/typography/23-Dream-Land-assemblogy/10.jpg"
     ]
   },
   {
@@ -1519,7 +1465,11 @@
         "text": "Workroom Specter (ISBN: 979-11-89356-88-0(00600))"
       }
     ],
-    "thumb": "img/archive/2022-A-vibrating bird-and-a-handwritten-letter/thumb.jpg"
+    "thumb": "img/archive/2022-A-vibrating bird-and-a-handwritten-letter/thumb.jpg",
+    "imgs": [
+      "img/archive/2022-A-vibrating bird-and-a-handwritten-letter/thumb.jpg",
+      "img/typography/spaceship/01.jpg"
+    ]
   },
   {
     "type": "archives",
