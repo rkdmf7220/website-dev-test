@@ -27,6 +27,12 @@
             "text": [
               "assemblogy: compose and combine, CICA Museum, Gimpo, KR"
             ]
+          },
+          {
+            "year": "2021",
+            "text": [
+              "Dream Land: Color, Gwangmyeong Civic Center, Gwangmyeong, KR"
+            ]
           }
         ]
       },
@@ -61,6 +67,17 @@
           }
         ]
       },
+      "project": {
+        "title": "Projects",
+        "items": [
+          {
+            "year": "2026",
+            "text": [
+              "Incheon Art Road, Incheon Art Platform and other venues, Incheon, KR (co-curated)"
+            ]
+          }
+        ]
+      },
       "PublicCollection": {
         "title": "Public Collections",
         "items": [
@@ -71,7 +88,7 @@
           },
           {
             "text": [
-              "\n\nLast Updated Dec, 2026"
+              "\n\nLast Updated Jan, 2027"
             ]
           }
         ]
@@ -140,13 +157,14 @@
           {
             "year": "2022",
             "text": [
-              "Vibrating Birds and Handwritten Letter, Art Sonje Center·S.A.P, Seoul, KR, Online*",
+              "Vibrating Birds and Handwritten Letter, Art Sonje Center·S.A.P, Seoul, Online, KR*",
               "VENOMOLD, Gallery OOOJH, Seoul, KR"
             ]
           },
           {
             "year": "2021",
             "text": [
+              "Singing word, singing text, Seoul Design Festival, Online, KR*",
               "Relativity Circuit: Sustainability Report, Dongduk art gallery, Seoul, KR",
               "Over the structures, CICA Museum, Gimpo, KR"
             ]
@@ -165,7 +183,7 @@
           {
             "year": "2026",
             "text": [
-              "Incheon Art Road, Incheon Art Platform, Incheon, KR (co-curated)*"
+              "Incheon Art Road, Incheon Art Platform and other venues, Incheon, KR (co-curated)*"
             ]
           },
           {
